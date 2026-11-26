@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Noel Vincent M. Ellorimo | Graphics Design Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <nav>
+          <a href="#home" class="logo" aria-label="NVE home"
+            ><b>N</b>V<i>E</i></a
+          >
+          <div class="links">
+            <a href="#home">Home</a><a href="#about">About</a
+            ><a href="#projects">Projects</a><a href="#style">Design Style</a
+            ><a href="#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home">
+        <div class="wrap">
+          <div class="hero-in">
+            <h1><span>Noel Vincent</span><span>M. Ellorimo</span></h1>
+            <p class="sub">
+              Graphics Design Student | Innovation • Vision • Entertainment
+            </p>
+            <p class="intro">
+              I create logos, posters, mock-ups, brand identities, brochures,
+              and magazines.
+            </p>
+            <div class="cta">
+              <a class="btn btn-primary" href="#projects">View My Work</a>
+              <a class="btn btn-ghost" href="#contact">Contact Me</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="wrap about-grid">
+          <div>
+            <h2>About Me</h2>
+            <div class="rule"></div>
+            <p>
+              I am a Graphics Design student. I focus on branding, layout, and
+              visual storytelling. My main brand project is NVE, a gaming and
+              entertainment identity built around Innovation, Vision, and
+              Entertainment.
+            </p>
+          </div>
+          <div class="skills">
+            <h3>Skills</h3>
+            <div class="chip">Logo Design</div>
+            <div class="chip">Poster Design</div>
+            <div class="chip">Mock-up Design</div>
+            <div class="chip">Brand Identity</div>
+            <div class="chip">Brochure Design</div>
+            <div class="chip">Magazine Layout</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="wrap">
+          <h2>My Projects</h2>
+          <div class="rule"></div>
+          <div class="grid" id="grid"></div>
+        </div>
+      </section>
+
+      <section id="style">
+        <div class="wrap">
+          <h2>Design Style</h2>
+          <div class="rule"></div>
+          <div class="swatches">
+            <div class="sw">
+              <div
+                class="col"
+                style="
+                  background: #0a1931;
+                  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+                "
+              ></div>
+              <div class="t">
+                <h3>Navy Blue</h3>
+                <code>#0A1931</code>
+                <p>Professional and Trust</p>
+              </div>
+            </div>
+            <div class="sw">
+              <div class="col" style="background: #0066ff"></div>
+              <div class="t">
+                <h3>Bright Blue</h3>
+                <code>#0066FF</code>
+                <p>Speed and Connectivity</p>
+              </div>
+            </div>
+            <div class="sw">
+              <div class="col" style="background: #ff8c00"></div>
+              <div class="t">
+                <h3>Orange</h3>
+                <code>#FF8C00</code>
+                <p>Energy and Excitement</p>
+              </div>
+            </div>
+            <div class="sw">
+              <div class="col" style="background: #ffffff"></div>
+              <div class="t">
+                <h3>White</h3>
+                <code>#FFFFFF</code>
+                <p>Clean and Clear</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="wrap">
+          <h2>Let’s Work Together</h2>
+          <div class="rule" style="margin-inline: auto"></div>
+          <p>Designed by: Noel Vincent M. Ellorimo | Graphics Design</p>
+          <!-- Replace with your real email address -->
+          <a class="btn btn-primary" href="mailto:your-email@example.com"
+            >Contact Me</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">© 2026 Noel Vincent M. Ellorimo - All Projects</div>
+    </footer>
+
+    <div
+      class="lb"
+      id="lb"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Project image"
+    >
+      <button class="x" id="lbx" aria-label="Close">&times;</button>
+      <img id="lbimg" alt="" />
+      <div class="cap">
+        <h3 id="lbt"></h3>
+        <p id="lbd"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
